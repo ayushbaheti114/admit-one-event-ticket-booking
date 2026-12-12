@@ -1,0 +1,13 @@
+
+ RUN  v2.1.9 /home/claude/event-ticket-booking/frontend
+
+ ✓ src/test/BookModal.test.jsx (3 tests) 303ms
+ ✓ src/test/TicketCard.test.jsx (4 tests) 192ms
+ ✓ src/test/Barcode.test.jsx (3 tests) 31ms
+ ✓ src/test/format.test.js (3 tests) 3ms
+
+ Test Files  4 passed (4)
+      Tests  13 passed (13)
+   Start at  02:20:40
+   Duration  4.85s (transform 280ms, setup 404ms, collect 847ms, tests 529ms, environment 1.78s, prepare 516ms)
+
