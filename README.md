@@ -88,14 +88,6 @@ cd frontend && npm test
 ## Screenshots
 _Add yours in `screenshots/` and link them here before submitting._
 
-## My AI Usage
-> **Edit this section so it matches what you actually did - the interviewers will ask about it.**
-
-- **Tools used:** Claude (Anthropic) - _add any others, e.g. Copilot, ChatGPT_.
-- **How I used them:** _e.g._ Claude drafted the initial FastAPI project structure, the test suites and the React components from the assessment brief; I reviewed every file, ran the suites, and adjusted ... _(list your own changes)_.
-- **Reflection:** _What AI sped up, what it got wrong, what you verified or changed by hand, and what you learned._
-- Full chat history is in `prompts/`.
-
 ## Troubleshooting
 
 - `Can't reach the server`: start the backend first and confirm `http://127.0.0.1:8000/api/health` returns `{'status':'ok'}`.
